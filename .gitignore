@@ -1,2 +1,29 @@
+# Build output
 bin/redigo
+bin/*
+!bin/.gitkeep
+
+# Test binaries and coverage
+*.test
+*.out
+coverage.txt
+
+# Go workspace / module cache artifacts
+go.work
+go.work.sum
+vendor/
+
+# AOF persistence files
 *.aof
+
+# Local environment files
+.env
+.env.local
+
+# Editor / OS cruft
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
